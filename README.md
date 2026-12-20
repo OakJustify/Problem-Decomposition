@@ -24,16 +24,25 @@ Each topic lives in its own folder with a series of documents that model its pro
 
 ```text
 problem-decomposition/
-├── jual-lpg3kg/   # Prosedur distribusi LPG 3 kg / LPG 3 kg distribution procedure
-├── teh/           # (Rencana) prosedur penyajian teh / (Planned) tea serving procedure
-└── README.md
+├── docs/
+│   └── images/                # Aset gambar untuk notebook / Image assets for notebooks
+├── jual-lpg3kg/               # Prosedur distribusi LPG 3 kg / LPG 3 kg distribution procedure
+│   ├── 1_problem-understanding.md
+│   ├── 1_problem-understanding.ipynb
+│   ├── 2_problem-decomposition.md
+│   └── 2_problem-decomposition.ipynb
+├── teh/                       # (Rencana) prosedur penyajian teh / (Planned) tea serving procedure
+├── README.md
+├── LICENSE
+└── .gitignore
 ```
 
 ### jual-lpg3kg — Distribusi LPG 3 kg
 
 | File | Isi / Content |
 | --- | --- |
-| `1_problem-understanding.md` | Pemahaman dasar LPG 3 kg (definisi, subsidi, keselamatan) / Basic understanding of LPG 3 kg (definition, subsidy, safety) |
+| `1_problem-understanding.md` / `.ipynb` | Pemahaman dasar LPG 3 kg (definisi, subsidi, keselamatan) / Basic understanding of LPG 3 kg (definition, subsidy, safety) |
+| `2_problem-decomposition.md` / `.ipynb` | Dekomposisi prosedur distribusi per aktor, lengkap dengan simulasi kode / Procedure decomposition per actor, with code simulation |
 
 ### teh — Penyajian Teh
 
@@ -56,6 +65,14 @@ Setiap project mengikuti pola yang sama:
 1. **Understand the problem** — identify the context and key terms.
 2. **Break down the procedure** — split the big process into small steps.
 3. **Write it structurally** — present it as a logical sequence, like code.
+
+---
+
+## Menjalankan Notebook / Running Notebooks
+
+Buka file `.ipynb` di Jupyter Notebook/Lab atau VS Code, lalu jalankan semua sel (*Run All*). Output sel kode sudah disertakan sehingga notebook tetap bisa dibaca tanpa menjalankannya.
+
+Open the `.ipynb` files in Jupyter Notebook/Lab or VS Code, then run all cells. Code cell outputs are pre-rendered, so the notebooks can be read without running them.
 
 ---
 
