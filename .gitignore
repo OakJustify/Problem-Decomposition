@@ -1,0 +1,33 @@
+# Sistem operasi / Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+
+# Editor
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+
+# File sementara / Temporary files
+*.tmp
+*.temp
+*.log
+tmp/
+temp/
+
+# Node / JavaScript (jika kode ditambahkan nanti / if code is added later)
+node_modules/
+dist/
+build/
+*.tgz
+
+# Python (jika kode ditambahkan nanti / if code is added later)
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
